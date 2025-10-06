@@ -1,0 +1,31 @@
+# Virtual Environment
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# Django
+*.log
+*.pot
+*.pyc
+__pycache__/
+
+# Static and media files (будут в продакшене)
+staticfiles/
+media/
+
+# Database
+db.sqlite3
+
+# Environment variables
+.env
+.env.local
+
+# Docker
+docker-compose.yml
+Dockerfile
+
+# Logs
+logs/
